@@ -37,3 +37,6 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 ## Live Link
 https://frontend-assignment-eight-opal.vercel.app
+
+## Figma Design
+https://www.figma.com/proto/TFJggnLyiYKjtioyDax0c3/Untitled?node-id=486-11&p=f&t=VDoYLQP2fxxFlrQG-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&hide-ui=1
